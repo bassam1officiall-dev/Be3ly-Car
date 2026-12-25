@@ -1,0 +1,305 @@
+export const COMPANY = {
+  nameAr: "بيعلي كار",
+  wordmark: "BE3LY CAR",
+  phone: "01152275979",
+  phoneIntl: "201152275979",
+  location: "القاهرة الجديدة",
+  tagline: "بيعها صح.. بيعها مع بيعلي كار",
+  instagramFollowers: "110 ألف",
+  tiktokFollowers: "20 ألف",
+  installmentDownPercent: "20%",
+  installmentYearsRange: "من سنة لـ 5 سنين",
+  soldRetentionDays: "7",
+} as const;
+
+export const PLACEHOLDER = {
+  tbd: "يُحدَّد",
+  demoLabel: "مثال للتوضيح",
+  photoMissing: "صورة العربية لسه ما وصلتش",
+  photoPlaceholder: "صورة العربية",
+  coverPlaceholder: "غلاف المعرض",
+} as const;
+
+export const NAV = {
+  home: "الرئيسية",
+  search: "دور",
+  sell: "بيع عربيتك",
+  account: "حسابي",
+  cars: "العربيات",
+  dealers: "التجار والمعارض",
+  login: "دخول",
+} as const;
+
+export const HERO = {
+  title: "بناخد عربيتك، نصوّرها، ونبيعها لجمهورنا بنفسنا",
+  subtitle: "ابعت بياناتها واحجز استلام أو فحص، وإحنا بننشرها على صفحاتنا ونرد على المشترين ونقفل البيعة.",
+  cta: "بيع عربيتك معانا",
+  secondaryLink: "دور على عربية",
+  audienceNote: "حوالي 110 ألف متابع على إنستجرام و20 ألف على تيك توك، في القاهرة الجديدة.",
+} as const;
+
+export const COMMON = {
+  currency: "جنيه",
+  km: "كم",
+  save: "حفظ",
+  saved: "محفوظة",
+  clear: "مسح",
+  all: "الكل",
+  used: "مستعمل",
+  newCar: "زيرو",
+  automatic: "أوتوماتيك",
+  manual: "مانيوال",
+  petrol: "بنزين",
+  diesel: "ديزل",
+  hybrid: "هايبرد",
+  electric: "كهرباء",
+  inspectedOnly: "مفحوصة",
+  installment: "تقسيط",
+  sold: "اتباعت",
+  pendingInspection: "مستنية الفحص",
+  noInspectionShort: "من غير فحص · اسأل قبل ما تروح",
+  noInspectionDetail: "العربية دي لسه من غير فحص من بيعلي كار. اسأل البائع عن الحالة ومتدفعش عربون قبل المعاينة.",
+  pendingInspectionDetail: "العربية عندنا، والفحص لسه ما خلصش. هتظهر تفاصيله أول ما يطلع التقرير.",
+  licenseValid: "سارية",
+  licenseExpiring: "بتنتهي قريب",
+  licenseExpired: "منتهية",
+  close: "إغلاق",
+  send: "ابعت",
+  submit: "تأكيد",
+  cancel: "إلغاء",
+  callUs: "كلّمنا",
+  backToCars: "رجوع للعربيات",
+  sortLabel: "ترتيب:",
+  sortNewest: "الأحدث",
+  sortPriceAsc: "الأقل سعر",
+  sortPriceDesc: "الأعلى سعر",
+  sortKmAsc: "الأقل عداد",
+  notFoundTitle: "الصفحة مش موجودة",
+  notFoundBody: "ممكن العربية اتشالت من العرض أو الرابط غلط.",
+} as const;
+
+export const SELLER_LABELS = {
+  be3ly: "بتبيعها إحنا · بيعلي كار",
+  be3lyShort: "بتبيعها إحنا",
+  showroom: "معرض موثّق",
+  dealer: "تاجر",
+  owner: "صاحب العربية",
+} as const;
+
+export const LISTING_STATUS_LABELS = {
+  received: "مستلمة",
+  under_inspection: "تحت الفحص",
+  published: "منشورة",
+  has_offer: "عليها عرض",
+  reserved: "محجوزة",
+  sold: "اتباعت",
+  withdrawn: "مسحوبة",
+} as const;
+
+export const HOME = {
+  latestTitle: "عربيات معروضة دلوقتي",
+  viewAllCars: "شوف كل العربيات",
+  whyTitle: "إيه اللي بيفرق لما تشتري من هنا",
+  whyItems: [
+    {
+      title: "حالة العربية مكتوبة على الكارت",
+      body: "لو العربية متفحوصة هتلاقي تاريخ الفحص. لو لسه من غير فحص بنكتبها صريحة من غير لف.",
+    },
+    {
+      title: "مفيش إعلان شغال بعد ما العربية تتباع",
+      body: "العربية اللي بتتباع بتفضل 7 أيام مكتوب عليها اتباعت بسعرها النهائي، وبعدها بتتشال.",
+    },
+    {
+      title: "كلم البائع على طول من غير حساب",
+      body: "زرار واتساب واحد من جوه الإعلان. مفيش تسجيل دخول ومفيش رقم مقفول.",
+    },
+  ],
+  soldTitle: "عربيات اتقفلت قريب",
+  soldNote: "بتفضل ظاهرة 7 أيام بسعرها النهائي عشان السوق يبان واضح.",
+  showroomTitle: "معارض موثّقة",
+  showroomLink: "شوف التجار والمعارض",
+  sellBandTitle: "عايز تبيع عربيتك وتعبت؟ سيبها علينا في بيعلي كار",
+  sellBandBody: "اختار تنزّلها بنفسك أو تسيبلنا الفحص والتصوير والنشر والتفاوض لحد البيع.",
+  sellBandCta: "نزّل عربيتك",
+  courseNoteTitle: "كورس تجارة السيارات أونلاين",
+  courseNoteBody: "بنقدّم كمان كورس أونلاين لتجارة السيارات. لو مهتم كلّمنا على نفس الرقم.",
+  courseNoteCta: "كلّمنا للتفاصيل",
+} as const;
+
+export const CARS_PAGE = {
+  title: "دور على عربية",
+  searchPlaceholder: "دوّر على ماركة أو موديل",
+  savedOnly: "المحفوظة",
+  emptyTitle: "مفيش نتايج",
+  emptyHint: "شيل فلتر أو وسّع البحث عشان تشوف باقي العربيات.",
+  clearAll: "مسح الفلاتر",
+  demoBanner: "البيانات المعروضة أمثلة للتوضيح فقط ومش مخزون فعلي حالياً.",
+  suggestionsTitle: "اقتراحات",
+  carCountSuffix: "عربية",
+  singleCarSuffix: "عربية",
+} as const;
+
+export const LISTING_PAGE = {
+  photoCounter: (current: number, total: number) => `صورة ${current} من ${total}`,
+  specs: {
+    year: "السنة",
+    km: "العداد",
+    gearbox: "الفتيس",
+    fuel: "الوقود",
+    location: "المكان",
+    license: "الرخصة",
+  },
+  conditionTitle: "حالة العربية والفحص",
+  marketTitle: "مقارنة السعر بالسوق",
+  sellerTitle: "مين اللي بيبيع",
+  whatsappCta: "كلّم على واتساب",
+  bookInspectionCta: "احجز معاينة",
+  requestFinanceCta: "اطلب تقسيط",
+  reportListingCta: "بلّغ عن الإعلان",
+  safetyNote: "متعاملش مع حد بره بيعلي كار، ومتدفعش عربون قبل المعاينة.",
+  installmentNote: (down: number, minY: number, maxY: number) =>
+    `متاح تقسيط: مقدم ${down}% وتقسيط من ${minY} لـ ${maxY} سنين. الشروط النهائية بتتأكد وقت المعاينة.`,
+  soldBannerTitle: "العربية اتباعت",
+  soldBannerNote: "العربية دي اتقفلت ومبقتش متاحة للبيع. بتفضل ظاهرة 7 أيام كمرجع للسوق.",
+  financeModalTitle: "اطلب تقسيط",
+  inspectionModalTitle: "احجز معاينة",
+  reportModalTitle: "بلّغ عن الإعلان",
+  nameLabel: "الاسم",
+  phoneLabel: "رقم الموبايل",
+  dateLabel: "اليوم المناسب",
+  reasonLabel: "سبب البلاغ",
+  notesLabel: "ملاحظات",
+  reportReasons: [
+    "العربية اتباعت ولسه منشورة",
+    "السعر غير صحيح",
+    "بيانات غلط أو ناقصة",
+    "تاجر متنكر في فرد",
+    "حاجة تانية",
+  ],
+  whatsappUnlockedHint: "الرقم ظهر مرة واحدة وتقدر تكمل على واتساب مباشرة.",
+  submittedHint: "تم تسجيل طلبك (نسخة تجريبية على جهازك).",
+  vinLabel: "رقم الشاسيه (VIN)",
+} as const;
+
+export const SELL_PAGE = {
+  title: "بيع عربيتك",
+  subtitle: "عندك طريقتين على نفس الشاشة: تنزّل عربيتك بنفسك، أو تسيبها لبيعلي كار تبيعها لك.",
+  routeSelfTitle: "نزّلها بنفسك",
+  routeSelfBody: "املا بيانات العربية، ارفع الصور والورق، واختار باقة النشر.",
+  routeManagedTitle: "بيعوهالي (اشتراك)",
+  routeManagedBody: "ارفع الصور والورق واحجز استلام أو فحص. إحنا بنسعّرها ونصوّرها وننشرها ونرد على المشترين.",
+  plansTitle: "الباقات",
+  plansNote: "كل الأسعار والعمولات والمدد لسه بتتحدد من الشركة ومكتوبة بعلامة يُحدَّد.",
+  viewPlan: "تفاصيل الباقة",
+  choosePlan: "اختار الباقة",
+  form: {
+    make: "الماركة",
+    model: "الموديل",
+    year: "السنة",
+    km: "العداد (كم)",
+    price: "السعر المطلوب (جنيه)",
+    city: "المنطقة",
+    gearbox: "الفتيس",
+    phone: "رقم الموبايل",
+    pickupDate: "ميعاد الاستلام أو الفحص",
+    photosUpload: "صور العربية",
+    papersUpload: "صور الورق (الرخصة)",
+    submitSelf: "نزّل عربيتك",
+    submitManaged: "احجز استلام أو فحص",
+    successSelf: "اتسجلت بيانات إعلانك (تجريبي). الخطوة الجاية: مراجعة الورق وتأكيد الباقة.",
+    successManaged: "اتحجز طلبك (تجريبي). الخطوة الجاية: تواصل فريق بيعلي كار على رقمك لتأكيد الفحص.",
+  },
+  fields: {
+    price: "السعر",
+    listings: "عدد العربيات",
+    photos: "الصور المشمولة",
+    days: "المدة",
+    featured: "إعلانات مميزة",
+    whoSells: "مين بيبيع",
+    commission: "العمولة",
+  },
+} as const;
+
+export const DEALERS_PAGE = {
+  title: "التجار والمعارض",
+  subtitle: "المعارض الموثّقة بتاخد علامة موثّق بعد تحقق فعلي، مش بالفلوس.",
+  verifiedShowroomsTitle: "معارض موثّقة",
+  openShowroom: "افتح صفحة المعرض",
+  dealerCtaTitle: "تاجر أو معرض وعايز تشتغل معانا؟",
+  dealerCtaBody: "ارفع عربياتك جملة بملف CSV، تابع الرسايل والعمولات، ودير فريقك من لوحة واحدة.",
+  dealerDashLink: "لوحة التاجر",
+  showroomDashLink: "لوحة المعرض",
+} as const;
+
+export const SHOWROOM_PAGE = {
+  verifiedBadge: "موثّق",
+  branchesLabel: "فروع",
+  branchesTitle: "الفروع والمواعيد",
+  offersTitle: "عروض حالية",
+  staffTitle: "الفريق",
+  tabAvailable: "المتاح",
+  tabOffers: "عروض",
+  tabSold: "اتباعت",
+  openMap: "الخريطة",
+  contactCta: "كلّم المعرض",
+  hoursLabel: "المواعيد:",
+  verificationTitle: "حالة التوثيق",
+} as const;
+
+export const DASHBOARDS = {
+  seller: {
+    title: "لوحة البائع",
+    subtitle: "تابع عربيتك، مين ماسكها، وإيه الخطوة الجاية.",
+    holderLabel: "العربية مع:",
+    nextStepLabel: "الخطوة الجاية:",
+    views: "المشاهدات",
+    saves: "الحفظ",
+    inquiries: "الاستفسارات",
+    offers: "العروض",
+    inspectionResult: "نتيجة الفحص",
+  },
+  dealer: {
+    title: "لوحة التاجر",
+    subtitle: "المخزون، الرسايل، العروض، ودفتر الهامش والعمولة.",
+    bulkTitle: "رفع عربيات جملة (CSV)",
+    bulkHint: "اختار ملف CSV بأعمدة: make,model,year,km,price,city أو ضيف عربية بالجدول.",
+    addRowBtn: "ضيف عربية",
+    stockTabPublished: "منشورة",
+    stockTabReserved: "محجوزة",
+    stockTabSold: "اتباعت",
+    leadsTitle: "صندوق الطلبات",
+    offersTitle: "العروض",
+    ledgerTitle: "دفتر الهامش والعمولة",
+    teamTitle: "أعضاء الفريق",
+  },
+  showroom: {
+    title: "لوحة المعرض",
+    subtitle: "حالة التوثيق، المخزون، سرعة الرد، والعروض.",
+    verificationTitle: "حالة التوثيق",
+    offersEditorTitle: "إدارة العروض",
+    analyticsTitle: "ملخص الأداء (مثال)",
+  },
+} as const;
+
+export const LOGIN_PAGE = {
+  title: "دخول لحسابك",
+  subtitle: "المشتري مش محتاج حساب عشان يدور أو يكلم البائع. الحساب للبائعين والتجار والمعارض وحفظ التنبيهات.",
+  phoneLabel: "رقم الموبايل",
+  sendOtp: "ابعت كود الدخول",
+  demoSwitchTitle: "جرّب لوحة حسب الدور (تجريبي)",
+  roles: [
+    { key: "buyer", label: "مشتري (بحث محفوظ وتنبيهات)", href: "/cars" },
+    { key: "seller", label: "عميل بائع", href: "/dashboard/seller" },
+    { key: "dealer", label: "تاجر", href: "/dashboard/dealer" },
+    { key: "showroom", label: "معرض موثّق", href: "/dashboard/showroom" },
+  ],
+  otpSentNote: "دي نسخة تجريبية. استخدم روابط اللوحات فوق عشان تستعرض كل دور.",
+} as const;
+
+export const FOOTER = {
+  about: "شركة تسويق وبيع سيارات للغير. القاهرة الجديدة.",
+  linksTitle: "أقسام الموقع",
+  contactTitle: "تواصل معانا",
+  phoneHint: "واتساب ومكالمات",
+  demoDisclaimer: "كل العربيات والباقات الحالية أمثلة للتوضيح (Demo) لحين إدخال المخزون والأسعار الرسمية.",
+} as const;

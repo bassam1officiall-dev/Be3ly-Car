@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --b3-red: #C0111F;
+  --b3-red-deep: #8E0C17;
+  --b3-ink: #14161A;
+  --b3-muted: #6C6A67;
+  --b3-line: #E4E1DC;
+  --b3-ground: #F4F2EF;
+  --b3-paper: #FFFFFF;
+  --b3-ok: #1F7A4D;
+  --b3-photo-surface: #EAE8E4;
+}
+
+html {
+  background-color: var(--b3-ground);
+  color: var(--b3-ink);
+  font-family: var(--font-ibm-plex-arabic), sans-serif;
+  letter-spacing: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--b3-ground);
+  color: var(--b3-ink);
+  font-size: 16px;
+  line-height: 1.7;
+  letter-spacing: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-almarai), var(--font-ibm-plex-arabic), sans-serif;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.b3-sheet-elevation {
+  box-shadow: 0 -8px 28px rgba(20, 22, 26, 0.14);
+}
+
+.b3-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.b3-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.b3-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.b3-tap {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.b3-placeholder-text {
+  border-bottom: 1px dashed var(--b3-muted);
+}
+
+.b3-hairline-label {
+  border-bottom: 1px solid var(--b3-line);
+  padding-bottom: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
